@@ -1,0 +1,16 @@
+iwadrn-dev-x MANUAL
+
+COMMANDS:
+
+iwadrn
+ -> scans current directory for .wad
+
+iwadrn -d <file.wad>
+ -> launches GTK window and runs IWAD via chocolate-doom backend
+
+iwadrn -h
+ -> shows help
+
+NOTES:
+- Requires GTK3 and SDL2
+- Backend uses chocolate-doom (no custom engine)
